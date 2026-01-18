@@ -1,0 +1,6 @@
+type Int = builtin.i64
+type Float = builtin.f64
+type Bool = builtin.bool
+type String = builtin.str
+
+type UInt = builtin.i64(x) | >= 0
